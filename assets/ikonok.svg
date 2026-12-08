@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/></symbol>
+<symbol id="case" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4h8v3M2 12l10 3 10-3m-10 1v3"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 10v11h5v-6h4v6h5V10"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m7 8 1 1 2-2m-3 7 1 1 2-2m3-5h4m-4 6h4"/></symbol>
+<symbol id="study" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v8"/></symbol>
+<symbol id="plane" viewBox="0 0 24 24"><path d="M22 2c1 1 0 3-2 5l-4 4 2 8-2 2-4-7-4 4v3l-2 1-2-4-3-2 1-2h3l4-4-7-4 2-2 8 2 5-4c2-1 4-1 5 0Z"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.5 12.5a5 5 0 0 1 7-7L12 7l1.5-1.5a5 5 0 0 1 7 7z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 2q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10ZM5 3v4M3 5h4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 8 6 4-6 4z"/></symbol>
+</defs></svg>
